@@ -1,0 +1,6 @@
+{
+  "name": "Instant",
+  "description": "Instant is a premium, modern, gradient-themed social media app combining photo/video feeds, stories, reels, messaging, analytics, settings, and a fully functional admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
